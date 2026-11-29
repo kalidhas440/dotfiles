@@ -16,6 +16,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("waybar -c ~/.config/waybar/config-hyprland.jsonc")
     hl.exec_cmd("swaybg -i " .. os.getenv("HOME") .. "/Pictures/Wallpapers/neon-girl-specs.png -m fill")
     hl.exec_cmd("nm-applet")
+    hl.exec_cmd("blueman-applet")
     hl.exec_cmd("copyq")
     hl.exec_cmd("kdeconnect-indicator")
 

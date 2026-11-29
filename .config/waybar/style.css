@@ -37,12 +37,45 @@ window#waybar {
 }
 
 /* Modules */
-#clock, #pulseaudio, #backlight, #battery, #cpu, #memory, #temperature, #network, #idle_inhibitor, #custom-mic, #power-profiles-daemon, #custom-notification, #tray {
+#clock, #pulseaudio, #backlight, #bluetooth, #battery, #cpu, #memory, #temperature, #network, #idle_inhibitor, #custom-mic, #power-profiles-daemon, #custom-notification, #tray {
     padding: 2px 5px;
     margin: 0px;
     border-radius: 6px;
     background: #1e1e2e;
     transition: background 0.3s ease-in-out;
+}
+
+
+/* Audio */
+#pulseaudio {
+    color: #cba6f7;
+    background: #322c49;
+    border-radius: 8px;
+}
+
+/* Screen brightness */
+#backlight {
+    color: #f9e2af;
+    background: #3f3525;
+    border-radius: 8px;
+}
+
+/* Bluetooth */
+#bluetooth {
+    color: #89b4fa;
+    background: #26364a;
+    border-radius: 8px;
+}
+
+#bluetooth.connected {
+    color: #a6e3a1;
+    background: #2a3a25;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+    color: #6c7086;
+    background: #313244;
 }
 
 #network {
