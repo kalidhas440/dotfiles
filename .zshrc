@@ -127,3 +127,4 @@ ZSH_AUTOSUGGEST_CLEAR_WIDGETS+=(bracketed-paste up-line-or-search down-line-or-s
 #        trap 'rm -f "$LOCKFILE"' EXIT
 #    fi
 #fi 
+rfkill block bluetooth
